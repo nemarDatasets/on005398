@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Open iEEG Dataset (Pediatric iEEG, Wayne State University and UCLA)",
-  "description": "This dataset contains interictal intracranial EEG (iEEG) recordings acquired during sleep from 185 de-identified pediatric epilepsy patients at UCLA Mattel Children's Hospital and Children's Hospital of Michigan. Per-subject folders include channel information, anatomical labels and resection status, and participant-level outcomes and background information. Derivatives include high-frequency oscillation (HFO) detections from RMS and MNI detectors, along with bipolar iEEG data used in a related study.",
-  "methods_description": "Interictal iEEG recordings were collected during sleep from pediatric epilepsy patients at UCLA Mattel Children's Hospital and Children's Hospital of Michigan. Subject-wise data includes channel names, anatomical labels, and resection status. HFO detection derivatives were generated using RMS and MNI detectors. Bipolar iEEG data used in a related time-frequency analysis study are also provided.",
+  "description": "This dataset contains interictal intracranial EEG (iEEG) recordings during sleep from 185 pediatric patients with epilepsy, collected at UCLA Mattel Children's Hospital and Children's Hospital of Michigan (Wayne State University). Each subject folder includes channel information, anatomical labels and resection status, and participants.tsv summarizes outcomes and background information. Derivatives provide high-frequency oscillation (HFO) detections from RMS and MNI detectors, along with bipolar iEEG data used in a related analysis.",
+  "methods_description": "Interictal iEEG was recorded during sleep. The UCLA recordings were acquired at 2000 Hz with a Nihon Kohden system using a default high-frequency filter of 600 Hz. HFOs were detected with RMS and MNI detectors and are provided in the derivatives folder.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -94,9 +94,6 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "iEEG"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
@@ -182,5 +179,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1717b7e1077c668f8c14e76c6af0db5c9420e98792634218ef2fa8f59cdead8f"
+  "source_hash": "f2c3c0d8ca2f9ae29779700698a254df35bdd84c25e7cc9109e1137b405f28ba"
 }
